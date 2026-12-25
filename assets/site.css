@@ -66,6 +66,25 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 dl dt { font-weight: 700; margin-top: 24px; }
 dl dd { margin: 4px 0 0; }
 
+.table-wrap { overflow-x: auto; margin: 0 0 12px; }
+
+table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+th, td {
+  padding: 10px 8px;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+th { font-weight: 700; border-top: none; }
+
 footer {
   padding-top: 20px;
   padding-bottom: 40px;
