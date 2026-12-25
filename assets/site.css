@@ -1,0 +1,77 @@
+:root {
+  --text: #2b2b2e;
+  --muted: #6b6b70;
+  --bg: #ffffff;
+  --accent: #ff829c;
+  --rule: #ececef;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f5;
+    --muted: #a1a1a8;
+    --bg: #1c1c1e;
+    --rule: #333336;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+
+header, main, footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid var(--accent);
+}
+
+header .brand {
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a { margin-left: 16px; font-size: 15px; }
+
+main { padding-top: 24px; padding-bottom: 48px; }
+
+h1 { font-size: 28px; line-height: 1.4; margin: 16px 0 24px; }
+h2 { font-size: 19px; line-height: 1.5; margin: 32px 0 8px; }
+p { margin: 0 0 12px; }
+
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+.lead { font-size: 19px; }
+.muted { color: var(--muted); font-size: 15px; }
+
+dl dt { font-weight: 700; margin-top: 24px; }
+dl dd { margin: 4px 0 0; }
+
+footer {
+  padding-top: 20px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer a { margin-right: 16px; }
