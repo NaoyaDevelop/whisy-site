@@ -1,0 +1,78 @@
+/* 使い方: 共有から保存する方法 (/guide/). Loaded after site.css; the site's
+   header and footer keep their look, the page body is wider and in cards. */
+.share-page {
+  --soft: #6b6b70;
+  --card: #f4f2f6;
+  --deep: #d93a5e;
+  --line: #e6e3ea;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: clip;
+}
+
+@media (prefers-color-scheme: dark) {
+  .share-page {
+    --soft: #a1a1a8;
+    --card: #2a2a2d;
+    --deep: #ff8fa8;
+    --line: #3a3a3e;
+  }
+}
+
+.share-page * { min-width: 0; }
+.share-page main { max-width: none; padding: 0; }
+.share-page h1, .share-page h2, .share-page h3 {
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Zen Maru Gothic", "Hiragino Sans", sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+.share-page h1 { font-size: clamp(28px, 5vw, 46px); }
+.share-page h2 { font-size: clamp(20px, 2.6vw, 26px); }
+.share-page section[id] { scroll-margin-top: 64px; }
+
+.band { padding-block: clamp(28px, 4vw, 56px); padding-inline: max(5vw, 16px); }
+.wrap { max-width: 1240px; margin: 0 auto; }
+
+.hero-band {
+  background: linear-gradient(120deg, #ff2d5a 0%, #ff8a4a 30%, #f5c53a 52%, #7ccb86 74%, #1ed6dc 100%);
+  color: #fff;
+  padding-bottom: 0;
+}
+.hero-band .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.hero-band p { font-size: 17px; max-width: 34em; margin: 14px 0 24px; text-shadow: 0 1px 2px #0003; }
+.hero { display: flex; gap: 14px; justify-content: center; align-items: flex-end; }
+.hero img { width: min(44%, 230px); height: auto; border-radius: 26px 26px 0 0; box-shadow: 0 -6px 30px #0003; display: block; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+.facts span { background: #ffffffe6; color: #1c1c1e; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+
+.jump { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+.jump div { overflow-x: auto; display: flex; gap: 6px; padding: 10px max(5vw, 16px); scrollbar-width: none; }
+.jump a { flex: none; margin: 0; color: var(--text); text-decoration: none; font-size: 14px; padding: 8px 14px; border-radius: 999px; background: var(--card); border: 1.5px solid transparent; min-height: 40px; display: flex; align-items: center; }
+.jump a:hover, .jump a:focus-visible { border-color: var(--accent); outline: none; }
+
+.share-page .lead { color: var(--soft); font-size: 16px; max-width: 44em; margin: 10px 0 0; }
+
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 22px; margin: 22px 0 0; padding: 0; list-style: none; }
+.step { background: var(--card); border-radius: 22px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.step .head { display: flex; gap: 12px; align-items: flex-start; }
+.num { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--accent); display: grid; place-items: center; font-weight: 700; font-size: 16px; }
+.step h3 { font-size: 17px; line-height: 1.45; padding-top: 4px; }
+.step p { margin: 0; color: var(--soft); font-size: 14.5px; line-height: 1.6; }
+.step figure { margin: auto 0 0; }
+
+.share-page figure { margin: 0; }
+.share-page figure img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--line); }
+
+.tips { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 22px; align-items: start; margin-top: 18px; }
+.tips figure { max-width: 260px; width: 100%; justify-self: center; }
+.tip-list { display: grid; gap: 16px; }
+.tip { background: var(--card); border-radius: 18px; padding: 18px 20px; }
+.tip b { display: block; margin-bottom: 4px; }
+.tip p { margin: 0; color: var(--soft); font-size: 15px; }
+.tip.warn b { color: var(--deep); }
+
+@media (max-width: 760px) {
+  .hero-band .wrap, .tips { grid-template-columns: 1fr; }
+  .hero img { width: min(42%, 200px); }
+}
