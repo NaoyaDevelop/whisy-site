@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方 | Whisy</title>
+<meta name="description" content="Whisyの使い方。アイテムの追加、ほかのアプリからの保存、タグでの整理、削除と元に戻す、リンク切れのアイテムの片付けまで、画面つきで説明します。">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Whisy</a>
+  <nav><a href="/support/">サポート</a><a href="/en/" lang="en">English</a></nav>
+</header>
+<main>
+<h1>使い方</h1>
+<p class="lead">Whisyは、ほしいものや行ってみたいお店を、URLや写真といっしょに残しておくアプリです。このページでは、画面ごとの使い方を説明します。</p>
+
+<nav class="toc" aria-label="目次">
+  <ol>
+    <li><a href="#add">アイテムを追加する</a></li>
+    <li><a href="#share">ほかのアプリから保存する</a></li>
+    <li><a href="#list">一覧で見る</a></li>
+    <li><a href="#filter">タグで絞り込む</a></li>
+    <li><a href="#edit">編集する・タグを変える</a></li>
+    <li><a href="#delete">削除する・元に戻す</a></li>
+    <li><a href="#broken">リンク切れのアイテムを片付ける</a></li>
+    <li><a href="#tags">タグを管理する</a></li>
+    <li><a href="#faq">困ったときは</a></li>
+  </ol>
+</nav>
+
+<h2 id="add">1. アイテムを追加する</h2>
+<p>一覧の右上の「＋」をタップすると、追加の画面が開きます。アイテムがまだないときは、画面の真ん中の「アイテムを追加」からも開けます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/01-empty.png" width="600" height="1304" loading="lazy" alt="アイテムがまだない一覧の画面。右上に＋ボタン、真ん中に「アイテムを追加」ボタンがある">
+    <figcaption>はじめて開いたときの画面</figcaption>
+  </figure>
+  <figure>
+    <img src="images/02-add.png" width="600" height="1304" loading="lazy" alt="アイテムを追加の画面。上から、タグ、URL、タイトル、画像、メモの欄が並ぶ">
+    <figcaption>追加の画面</figcaption>
+  </figure>
+</div>
+<p>入力する項目は次のとおりです。</p>
+<dl>
+  <dt>タグ（必須）</dt>
+  <dd>「商品」「お店」など、アイテムの分類です。1つ以上選んでください。複数選べます。「＋ 追加」から新しいタグを作ることもできます。</dd>
+  <dt>URL</dt>
+  <dd>商品やお店のページのURLです。入れてから「再取得」をタップすると、ページのタイトルと画像を自動で読み込みます。</dd>
+  <dt>タイトル</dt>
+  <dd>URLから読み込んだタイトルを書き換えたいときに入力します。URLがないときは、タイトルが必須です。</dd>
+  <dt>画像</dt>
+  <dd>「写真を選ぶ」から、写真ライブラリの写真を付けられます。ページから読み込んだ画像の代わりにもなります。</dd>
+  <dt>メモ・カスタムフィールド</dt>
+  <dd>メモは自由に書けます。カスタムフィールドでは「予算」「行きたい日」のように、名前を付けた項目（テキスト・日付・URL）を足せます。</dd>
+</dl>
+<p>入力が終わったら、右上の「保存」をタップします。</p>
+<div class="shots">
+  <figure>
+    <img src="images/14-url-fetch.png" width="600" height="1304" loading="lazy" alt="URL欄にURLが入り、「取得成功」と表示され、タイトル欄にページのタイトルが入った画面">
+    <figcaption>URLからタイトルを読み込んだところ</figcaption>
+  </figure>
+  <figure>
+    <img src="images/03-edit-photo.png" width="600" height="1304" loading="lazy" alt="画像の欄に選んだ写真が表示され、その下に「写真を変更」がある画面">
+    <figcaption>写真を付けたところ</figcaption>
+  </figure>
+</div>
+<p class="note">URLが「https://」で始まらないページは、タイトルや画像を自動で読み込みません。必要な項目は手で入力してください。</p>
+
+<h2 id="share">2. ほかのアプリから保存する</h2>
+<p>Safariやほかのアプリで見ているページは、アプリを切り替えずにそのまま保存できます。</p>
+<ol class="steps">
+  <li>保存したいページで、共有ボタンをタップします。</li>
+  <li>アプリの一覧から「Whisy」を選びます。</li>
+  <li>タグを選び、必要ならタイトルとメモを書いて、「保存」をタップします。</li>
+</ol>
+<div class="shots">
+  <figure>
+    <img src="images/16-share-sheet.png" width="600" height="1304" loading="lazy" alt="Safariの共有シート。アプリの並びにWhisyのアイコンがある">
+    <figcaption>共有シートからWhisyを選ぶ</figcaption>
+  </figure>
+  <figure>
+    <img src="images/17-share-compose.png" width="600" height="1304" loading="lazy" alt="「Whisyに追加」の画面。タグ、ページのタイトルとURL、タイトル欄、メモ欄が並ぶ">
+    <figcaption>「Whisyに追加」の画面</figcaption>
+  </figure>
+</div>
+<h3 id="share-favorite">共有シートの先頭にWhisyを出す</h3>
+<p>Whisyが共有シートに見当たらないときや、すぐに選べるようにしたいときは、Whisyを「よく使う項目」に入れておきましょう。共有シートのアプリの並びで、いちばん前に出るようになります。</p>
+<ol class="steps">
+  <li>共有シートのアプリの並びを右端までスクロールして、「その他」をタップします。</li>
+  <li>右上の「編集」をタップします。</li>
+  <li>「Whisy」の左にある緑の「＋」をタップします。Whisyが「よく使う項目」に移ります。</li>
+  <li>右上のチェックをタップして編集を終え、左上のチェックをタップして共有シートに戻ります。</li>
+</ol>
+<div class="shots">
+  <figure>
+    <img src="images/16b-share-apps.png" width="600" height="1304" loading="lazy" alt="「その他」をタップして開いた「アプリ」の一覧。右上に「編集」がある">
+    <figcaption>「その他」で開く一覧</figcaption>
+  </figure>
+  <figure>
+    <img src="images/16c-share-edit.png" width="600" height="1304" loading="lazy" alt="「編集」をタップしたところ。それぞれのアプリの左に緑の＋が出ている">
+    <figcaption>「編集」で緑の「＋」が出る</figcaption>
+  </figure>
+  <figure>
+    <img src="images/16d-share-favorite.png" width="600" height="1304" loading="lazy" alt="Whisyが「よく使う項目」に移ったところ">
+    <figcaption>Whisyが「よく使う項目」に入った</figcaption>
+  </figure>
+  <figure>
+    <img src="images/16e-share-first.png" width="600" height="1304" loading="lazy" alt="共有シートのアプリの並びで、Whisyがいちばん左に表示されている">
+    <figcaption>共有シートの先頭にWhisyが出る</figcaption>
+  </figure>
+</div>
+<p class="note">「よく使う項目」から外すときは、同じ画面の「編集」で、Whisyの左にある赤い「−」をタップします。</p>
+
+<h2 id="list">3. 一覧で見る</h2>
+<p>保存したアイテムは、新しいものから順に並びます。アイテムをタップすると開いて、メモやカスタムフィールド、追加した日が表示されます。もう一度タップすると閉じます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/04-list.png" width="600" height="1304" loading="lazy" alt="アイテムの一覧。写真、タイトル、タグが1行ずつ並ぶ">
+    <figcaption>アイテムの一覧</figcaption>
+  </figure>
+  <figure>
+    <img src="images/05-expanded.png" width="600" height="1304" loading="lazy" alt="アイテムを開いたところ。大きな写真の下にタイトル、追加日、メモ、カスタムフィールド、タグ、操作ボタンが並ぶ">
+    <figcaption>アイテムを開いたところ</figcaption>
+  </figure>
+</div>
+<p>開いたアイテムの右下には、4つのボタンが並びます。左から順に、次のとおりです。</p>
+<figure class="crop">
+  <img src="images/05b-row-actions.png" width="600" height="272" loading="lazy" alt="URLのあるアイテムを開いたところ。右下に、編集、タグを変更、共有、開くの4つのボタンが並ぶ">
+</figure>
+<div>
+  <dl>
+    <dt>編集</dt>
+    <dd>アイテムの編集の画面を開きます。</dd>
+    <dt>タグを変更</dt>
+    <dd>タグだけをすばやく付け替えます。</dd>
+    <dt>共有</dt>
+    <dd>URLをほかのアプリに送ります。</dd>
+    <dt>開く</dt>
+    <dd>ページをブラウザで開きます。</dd>
+  </dl>
+</div>
+<p class="note">「共有」と「開く」は、URLのあるアイテムだけで使えます。</p>
+
+<h2 id="filter">4. タグで絞り込む</h2>
+<p>一覧の上に並ぶタグをタップすると、そのタグの付いたアイテムだけが表示されます。「すべて」をタップすると元に戻ります。開いたアイテムのタグをタップしても、同じように絞り込めます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/06-filter.png" width="600" height="1304" loading="lazy" alt="上のタグの並びで「お店」が選ばれ、お店のタグが付いた2件だけが表示された一覧">
+    <figcaption>「お店」で絞り込んだところ</figcaption>
+  </figure>
+</div>
+
+<h2 id="edit">5. 編集する・タグを変える</h2>
+<p>アイテムを開いて「編集」をタップすると、タイトル、写真、メモ、タグ、カスタムフィールドを変えられます。保存したあとのURLは変えられません。URLを変えたいときは、新しいアイテムとして追加してください。</p>
+<p>タグだけを変えたいときは「タグを変更」が便利です。チェックを付け外しして「完了」をタップします。ここから新しいタグも作れます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/07-tag-sheet.png" width="600" height="1304" loading="lazy" alt="「タグを変更」の画面。商品、お店、カフェが並び、お店とカフェにチェックが付いている">
+    <figcaption>「タグを変更」の画面</figcaption>
+  </figure>
+</div>
+
+<h2 id="delete">6. 削除する・元に戻す</h2>
+<p>一覧のアイテムを左にスワイプすると、削除のボタンが出ます。削除すると画面の下に「元に戻す」が出るので、まちがえて消したときはそこをタップしてください。</p>
+<div class="shots">
+  <figure>
+    <img src="images/08-swipe.png" width="600" height="1304" loading="lazy" alt="アイテムを左にスワイプし、右側に赤いゴミ箱のボタンが出たところ">
+    <figcaption>左にスワイプして削除</figcaption>
+  </figure>
+  <figure>
+    <img src="images/09-undo.png" width="600" height="1304" loading="lazy" alt="削除したあとの一覧。画面の下に「アイテムを削除しました」と「元に戻す」が表示されている">
+    <figcaption>下に出る「元に戻す」</figcaption>
+  </figure>
+</div>
+<p>いくつかをまとめて消すときは、右上の「…」から「選択」をタップします。消したいアイテムを選んで、右下の「削除」をタップします。「すべて選択」で表示中のアイテムをすべて選べます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/10-menu.png" width="600" height="1304" loading="lazy" alt="右上の「…」をタップして、「選択」と「設定」のメニューが開いたところ">
+    <figcaption>「…」のメニュー</figcaption>
+  </figure>
+  <figure>
+    <img src="images/11-select.png" width="600" height="1304" loading="lazy" alt="選択の画面。2件にチェックが付き、下に「2件選択中」と削除ボタンがある">
+    <figcaption>選んでまとめて削除</figcaption>
+  </figure>
+</div>
+
+<h2 id="broken">7. リンク切れのアイテムを片付ける</h2>
+<p>URLのページが見つからなかったアイテムには、「リンク切れ」のタグが自動で付きます。ページが削除されたか、URLが変わった可能性があります。</p>
+<p>一覧の上の「リンク切れ」をタップすると、そのアイテムだけが表示されます。「まとめて削除」で一度に消せます。消したあとも「元に戻す」で戻せます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/15-broken-link.png" width="600" height="1304" loading="lazy" alt="「リンク切れ」で絞り込んだ一覧。上に説明と「まとめて削除」ボタン、下にリンク切れのタグが付いたアイテムがある">
+    <figcaption>「リンク切れ」で絞り込んだところ</figcaption>
+  </figure>
+</div>
+
+<h2 id="tags">8. タグを管理する</h2>
+<p>右上の「…」から「設定」を開き、「タグの管理」をタップします。自分で作ったタグは、タップすると名前の変更や削除ができます。2つ以上あるときは「並び替え」で順番を変えられます。「商品」と「お店」は最初からあるタグで、変更や削除はできません。</p>
+<p>タグを削除しても、アイテムは消えません。そのタグが外れるだけです。ほかにタグがないアイテムには「商品」が付きます。</p>
+<div class="shots">
+  <figure>
+    <img src="images/12-settings.png" width="600" height="1304" loading="lazy" alt="設定の画面。タグの管理、プライバシーポリシー、ライセンス、お問い合わせが並び、下にバージョンが表示されている">
+    <figcaption>設定の画面</figcaption>
+  </figure>
+  <figure>
+    <img src="images/13-tag-manage.png" width="600" height="1304" loading="lazy" alt="タグの管理の画面。デフォルトの商品とお店、追加したタグのカフェ、タグを追加のボタンが並ぶ">
+    <figcaption>タグの管理</figcaption>
+  </figure>
+</div>
+<p>設定の画面からは、プライバシーポリシーの確認や、開発者へのお問い合わせもできます。</p>
+
+<h2 id="faq">9. 困ったときは</h2>
+<dl>
+  <dt>同じURLのページを保存しようとしたら、注意が出ました</dt>
+  <dd>
+    <p>そのURLのアイテムがすでにあります。そのまま保存すると、前のアイテムを今回の内容で更新するか確認します。空欄にした項目は、前の内容が残ります。</p>
+    <figure class="single">
+      <img src="images/18-share-duplicate.png" width="600" height="1304" loading="lazy" alt="「Whisyに追加」の画面で、タイトル欄の下に「同じURLのアイテムがあります（保存時に上書きを確認します）」と表示されている">
+    </figure>
+  </dd>
+  <dt>タイトルや画像が読み込まれません</dt>
+  <dd>通信できているか確かめてから、「再取得」をタップしてください。ページによっては、タイトルや画像を読み込めないことがあります。そのときは手で入力するか、写真を選んでください。</dd>
+  <dt>そのほかの質問</dt>
+  <dd><a href="/support/">サポート</a>のページをご覧ください。</dd>
+</dl>
+</main>
+<footer>
+  <a href="/">ホーム</a><a href="/guide/">使い方</a><a href="/privacy/">プライバシーポリシー</a><a href="/support/">サポート</a>
+</footer>
+</body>
+</html>
